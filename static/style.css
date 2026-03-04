@@ -1,0 +1,54 @@
+body {
+    background: #e3f2fd;
+    font-family: Arial;
+}
+
+.container {
+    width: 60%;
+    margin: 40px auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.header {
+    background: linear-gradient(to right, #1565c0, #1e88e5);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.form-box {
+    padding: 30px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    background: #1976d2;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 100%;
+}
+
+.result {
+    margin: 20px;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.danger {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.success {
+    background: #d4edda;
+    color: #155724;
+}
